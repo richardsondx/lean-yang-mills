@@ -1,5 +1,10 @@
 # lean-yang-mills
 
+[![Lean](https://github.com/richardsondx/lean-yang-mills/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-yang-mills/actions/workflows/lean.yml)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 The verified floor for the Yang-Mills mass gap work in Lean. This repo holds
 what is proved so far, and it names what is still open.
 

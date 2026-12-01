@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«lean-yang-mills»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
